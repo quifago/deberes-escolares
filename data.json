@@ -1,9 +1,140 @@
 [
   {
+    "id": "2026-12-09",
+    "label": "9–11 diciembre",
+    "year": "2026",
+    "context": "Semana próxima",
+    "canvaUrl": "https://homeschool.alexiaclassroom.com/pluginfile.php/92160/mod_folder/content/0/DECEMBER/2.%2009%20-%201112%20CANVA%20SEMANAL.pdf",
+    "sections": [
+      {
+        "day": "Miércoles",
+        "date": "9 DIC",
+        "items": [
+          {
+            "id": "20261209-steam-mastery",
+            "subject": "STEAM · Mission Mastery Practice",
+            "text": "Completar Mission Mastery Practice.",
+            "note": "No se ha localizado un archivo con ese nombre en la carpeta de STEAM."
+          },
+          {
+            "id": "20261209-chatty",
+            "subject": "Inglés · Chatty Champs",
+            "text": "Llevar algo verde y hablar inglés en todo el centro, también en el patio."
+          }
+        ]
+      },
+      {
+        "day": "Viernes",
+        "date": "11 DIC",
+        "items": [
+          {
+            "id": "20261211-morfologia",
+            "subject": "SL · morfología",
+            "text": "Hacer las fichas 2 y 3 del dosier de morfología.",
+            "resources": [
+              {
+                "label": "Dosier de morfología",
+                "url": "https://homeschool.alexiaclassroom.com/pluginfile.php/93717/mod_folder/content/0/Recursos%20de%20aprendizaje%20/Dosier%20morfolog%C3%ADa%201%C2%BA%20ESO.pdf?forcedownload=1"
+              }
+            ]
+          },
+          {
+            "id": "20261211-lectura",
+            "subject": "SL · 1.º A",
+            "text": "Leer el capítulo 7, «Les bruixes de Planes», de Llegendes valencianes, y completar las actividades de la propuesta didáctica, páginas 11–12.",
+            "note": "Las páginas son de la propuesta didáctica, que no se ha localizado."
+          },
+          {
+            "id": "20261211-oliver",
+            "subject": "Inglés · lectura",
+            "text": "Llevar Oliver Twist a clase; el centro pide traerlo cada viernes.",
+            "note": "Si falta el libro, el centro pide comprarlo cuanto antes: ISBN 978-0241430958."
+          }
+        ]
+      },
+      {
+        "day": "Durante la semana",
+        "date": "SIN FECHA INDICADA",
+        "items": [
+          {
+            "id": "20261209-herbario",
+            "subject": "STEAM · herbario",
+            "text": "Elegir dos plantas de tipos distintos entre los cuatro estudiados, recoger un elemento de cada una y comenzar a conservarlos.",
+            "note": "Compartir con Andreas una foto del proceso desde la cuenta escolar.",
+            "resources": [
+              {
+                "label": "Guía STEAM LS2",
+                "url": "https://homeschool.alexiaclassroom.com/pluginfile.php/93800/mod_folder/content/0/1st%20ESO%20LS2_Guide.pdf?forcedownload=1"
+              }
+            ]
+          },
+          {
+            "id": "20261209-human-era",
+            "subject": "Línea de tiempo · Human Era",
+            "text": "Hacer un mapa mental de la línea de tiempo «Human Era»."
+          },
+          {
+            "id": "20261209-oliver",
+            "subject": "Inglés · Oliver Twist · 1.º A",
+            "text": "Leer el capítulo 4 y contestar las dos preguntas de ese capítulo en la página 101.",
+            "resources": [
+              {
+                "label": "Mapa mental de Oliver Twist",
+                "url": "https://homeschool.alexiaclassroom.com/pluginfile.php/89103/mod_folder/content/0/Oliver%20Twist%20mind%20map.pdf?forcedownload=1"
+              }
+            ],
+            "note": "El mapa mental enlazado es material complementario, no un deber identificado en el Canva."
+          },
+          {
+            "id": "20261209-partitura",
+            "subject": "Art Home Project",
+            "text": "Revisar la partitura.",
+            "note": "No se ha localizado la partitura en los materiales revisados."
+          },
+          {
+            "id": "20261209-reto",
+            "subject": "Reto semanal",
+            "text": "Signar el estribillo de un villancico."
+          }
+        ]
+      }
+    ],
+    "clarifications": [
+      {
+        "title": "SL · 15 L",
+        "text": "El Canva indica «15 L todos los martes» sin explicar a qué se refiere."
+      },
+      {
+        "title": "Baloncesto familiar",
+        "text": "El cartel menciona a padres, profesorado y alumnos de 3.º y 4.º ESO; el formulario menciona familias y docentes e incluye 1.º ESO A. No está claro que un alumno de 1.º pueda jugar."
+      }
+    ],
+    "notices": [
+      {
+        "title": "Jueves 10",
+        "text": "Semifinales de monólogos de 1.º ESO sobre empatía; no se indica qué alumnos participan."
+      },
+      {
+        "title": "Martes 15",
+        "text": "Taller de adornos navideños."
+      },
+      {
+        "title": "Viernes 18",
+        "text": "Christmas family day. Torneo familiar de baloncesto desde las 16:00; inscripción antes del 9 de diciembre.",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdrwZ55gVxPTxCc6LsbBoFMNCTGv_w8FvWbRe4HlP8u8p6c4w/viewform",
+        "linkLabel": "Formulario de inscripción"
+      },
+      {
+        "title": "En clase",
+        "text": "Francés: tercera situación y vocabulario navideño. Sociolingüístico: periódico de secundaria y carta al amigo invisible."
+      }
+    ]
+  },
+  {
     "id": "2026-11-30",
     "label": "30 noviembre–4 diciembre",
     "year": "2026",
-    "context": "Semana próxima",
+    "context": "Semana anterior",
     "sections": [
       {
         "day": "Lunes",
