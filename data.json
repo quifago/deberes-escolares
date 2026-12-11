@@ -1,9 +1,156 @@
 [
   {
+    "id": "2026-12-14",
+    "label": "14–18 diciembre",
+    "year": "2026",
+    "context": "Semana próxima",
+    "canvaUrl": "https://homeschool.alexiaclassroom.com/pluginfile.php/92160/mod_folder/content/0/DECEMBER/3.%2014%20-%201812%20CANVA%20SEMANAL.pdf",
+    "sections": [
+      {
+        "day": "Lunes",
+        "date": "14 DIC",
+        "items": [
+          {
+            "id": "20261214-steam-animal",
+            "subject": "STEAM · Wild Wonders",
+            "text": "Completar la ficha del animal con la información de la sección Discovery de LS3.",
+            "resources": [
+              {
+                "label": "Ficha del animal",
+                "url": "https://d34c7q5wjf4spy.cloudfront.net/6ab7a25a4a42ba6f8ea82969/1c9ca2dc10574c28b3479f7826b7c9814bf54d3eb75542d6bab75b2b5a5fcfc9/1st%20ESO%20LS3_Discovery%20Animal%20File%20Worksheet.png",
+                "external": true
+              }
+            ]
+          },
+          {
+            "id": "20261214-steam-mapa",
+            "subject": "STEAM · vertebrados e invertebrados",
+            "text": "En el cuaderno de clase (CS), elaborar un mapa mental con las características principales de vertebrados e invertebrados de LS3 Deepening D1.",
+            "resources": [
+              {
+                "label": "Vertebrados e invertebrados",
+                "url": "https://d34c7q5wjf4spy.cloudfront.net/6ab7a25a4a42ba6f8ea82969/8fc2c56460b34c338a559fb97d1ddbedd80aed94dffc41a0968c71264c9eb508/1st%20ESO%20LS3_D1%20Vertebrates%20vs%20Invertebrates.pdf",
+                "external": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Martes",
+        "date": "15 DIC",
+        "items": [
+          {
+            "id": "20261215-carta",
+            "subject": "Sociolingüístico · amigo invisible",
+            "text": "Pensar y hacer el borrador de la carta al amigo invisible; la carta se hará en clase el martes por la tarde."
+          },
+          {
+            "id": "20261215-reto",
+            "subject": "Reto semanal",
+            "text": "Signar el estribillo de un villancico y contar un chiste navideño."
+          }
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "date": "16 DIC",
+        "items": [
+          {
+            "id": "20261216-chatty",
+            "subject": "Inglés · Chatty Champs Day",
+            "text": "Hablar en inglés en todas partes, también en el patio, y llevar algo verde."
+          }
+        ]
+      },
+      {
+        "day": "Viernes",
+        "date": "18 DIC",
+        "items": [
+          {
+            "id": "20261218-valenciano",
+            "subject": "Lectura en valenciano · 1.º A",
+            "text": "Terminar el capítulo 8 de Llegendes valencianes, «L’illa de Benidorm», y hacer las actividades de la página 13 de la propuesta didáctica: ejercicios 25–28.",
+            "note": "La propuesta es de la editorial para el ISBN del libro indicado en el plan lector.",
+            "resources": [
+              {
+                "label": "Propuesta didáctica · Bromera",
+                "url": "https://bromera.com/tl_files/pdfs/propostes/9788490264065_PD.pdf",
+                "external": true
+              }
+            ]
+          },
+          {
+            "id": "20261218-oliver",
+            "subject": "Inglés · lectura",
+            "text": "Llevar Oliver Twist a clase; el Canva pide traerlo todos los viernes.",
+            "note": "El centro pide comprar cuanto antes el libro del plan lector de inglés, ISBN 978-0241430958."
+          }
+        ]
+      },
+      {
+        "day": "Durante la semana",
+        "date": "SIN FECHA INDICADA",
+        "items": [
+          {
+            "id": "20261214-art",
+            "subject": "Art Home Project",
+            "text": "Revisar la partitura.",
+            "note": "No se ha localizado la partitura en la carpeta de arte consultada."
+          },
+          {
+            "id": "20261214-video",
+            "subject": "Inglés · proyecto LS2",
+            "text": "Vídeo-receta para trabajar la diversidad cultural.",
+            "note": "La diapositiva no indica fecha ni otros requisitos."
+          },
+          {
+            "id": "20261214-habits",
+            "subject": "Atomic Habits",
+            "text": "Completar rutina diaria, planificación semanal, calendario mensual, frase y canción motivadoras y objetivos del mes en los ámbitos emocional, ejecutivo, económico, académico y deportivo.",
+            "note": "El Canva también propone un rincón motivador, preparar el estuche, revisar la agenda y trabajar en bloques de 20 minutos con descansos de 5."
+          }
+        ]
+      }
+    ],
+    "clarifications": [
+      {
+        "title": "Partitura de arte",
+        "text": "No se ha localizado en la carpeta de arte consultada."
+      },
+      {
+        "title": "Vídeo-receta",
+        "text": "La diapositiva indica el proyecto, pero no una fecha ni otros requisitos."
+      },
+      {
+        "title": "Baloncesto familiar",
+        "text": "El cartel menciona familias, profesorado y alumnado de 3.º y 4.º ESO; el formulario incluye 1.º ESO A. No está claro si un alumno de 1.º puede jugar."
+      }
+    ],
+    "notices": [
+      {
+        "title": "Martes 15",
+        "text": "Christmas Ornament Workshop."
+      },
+      {
+        "title": "Miércoles 16",
+        "text": "Chatty Champs Day: hablar inglés también en el patio y llevar algo verde."
+      },
+      {
+        "title": "Viernes 18",
+        "text": "Christmas family day. Torneo familiar de baloncesto desde las 16:00; el plazo de inscripción terminó el 9 de diciembre."
+      },
+      {
+        "title": "En clase",
+        "text": "Sociolingüístico: periódico escolar y actividades navideñas. Francés: LS3 «L’esprit d’équipe» y vocabulario navideño. Ámbito socioemocional: necesidades universales, rueda de opciones y fortalezas."
+      }
+    ]
+  },
+  {
     "id": "2026-12-09",
     "label": "9–11 diciembre",
     "year": "2026",
-    "context": "Semana próxima",
+    "context": "Semana anterior",
     "canvaUrl": "https://homeschool.alexiaclassroom.com/pluginfile.php/92160/mod_folder/content/0/DECEMBER/2.%2009%20-%201112%20CANVA%20SEMANAL.pdf",
     "sections": [
       {
